@@ -1,5 +1,3 @@
-***
-
 ## Help
 
 Aliases: `ot help`
